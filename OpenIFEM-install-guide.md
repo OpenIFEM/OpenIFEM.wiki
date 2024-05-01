@@ -21,7 +21,7 @@ An installation script is provided to automatically configure and build OpenIFEM
 - **PETSC version 3.15.3**
 - **P4est version 2.2**
 - **Metis 5.1.0**
-- **Deal.II version 9.3.1** (compatible with changes in pull request #50)
+- **Deal.II version 9.3.1** (9.4.1 is compatible with changes in pull request #50)
   
 
 ### Using the Installation Script
