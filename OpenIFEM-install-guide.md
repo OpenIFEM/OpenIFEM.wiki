@@ -16,23 +16,13 @@ Before installing OpenIFEM, ensure the following software and packages are insta
 
 ## Installation Script
 
-An installation script is provided to automatically configure and build OpenIFEM and its dependencies. Below are the dependencies compatible with OpenIFEM as of May 2023, along with useful links for manual installation if preferred:
+An installation script is provided to automatically configure and build OpenIFEM and its dependencies. Below are the dependencies compatible with OpenIFEM as of May 2023
 
 - **PETSC version 3.15.3**
-  - [Install Guide](#)
-  - [Download](#)
-
 - **P4est version 2.2**
-  - [Install Guide](#)
-  - [Download](#)
-
 - **Metis 5.1.0**
-  - [Download](#)
-  - Install guide: See documentation in the source folder
-
 - **Deal.II version 9.3.1** (compatible with changes in pull request #50)
-  - [Download](#)
-  - [Install Guide](#)
+  
 
 ### Using the Installation Script
 
