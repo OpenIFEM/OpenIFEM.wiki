@@ -128,4 +128,4 @@ git clone https://github.com/OpenIFEM/OpenIFEM.git
 cd ..
 mkdir OpenIFEM-build
 cd OpenIFEM-build
-cmake ../OpenIFEM-source/OpenIFEM -DDEAL_II_DIR=../../../OpenIFEM-dependencies &#8203;``【oaicite:0】``&#8203;
+cmake ../OpenIFEM-source/OpenIFEM -DDEAL_II_DIR=../../../OpenIFEM-dependencies
