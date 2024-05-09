@@ -129,3 +129,4 @@ cd ..
 mkdir OpenIFEM-build
 cd OpenIFEM-build
 cmake ../OpenIFEM-source/OpenIFEM -DDEAL_II_DIR=../../../OpenIFEM-dependencies
+make -j 4
