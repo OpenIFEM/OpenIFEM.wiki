@@ -6,7 +6,7 @@ This guide provides detailed instructions for new users on how to download and b
 
 Before installing OpenIFEM, ensure the following software and packages are installed on your system. It is generally recommended to use a package manager for these installations:
 
-- **mpich**
+- **mpich or openmpi**
 - **Python 3**
 - **Fortran 90**
 - **CMake**
