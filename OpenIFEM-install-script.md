@@ -59,7 +59,7 @@ if test $do_p4est -eq 1 ; then
     fi
     tar -xvf ../p4est-2.2.tar.gz
     cd p4est-2.2
-    ./configure --enable-mpi
+    ./configure --enable-mpi --prefix=$HOME/local
     make -j 4
     make install
     cd ..
@@ -101,7 +101,8 @@ if test $do_dealii -eq 1 ; then
       -DPETSC_ARCH=x86_64 \
       -DPETSC_DIR=../petsc-3.15.3 \
       -DDEAL_II_WITH_METIS=ON \
-      -DMETIS_DIR=../metis-5.1.0
+      -DMETIS_DIR=../metis-5.1.0 \
+      -DCMAKE_INSTALL_PREFIX=$HOME/local
 
     make -j 4
     make install
