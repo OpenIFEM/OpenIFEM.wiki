@@ -1,4 +1,5 @@
 # Docker Install
+Docker allows the OpenIFEM software to be containerized, so that installation is easier and works across different operating systems without needed to install any dependencies of OpenIFEM. Use this guide if you are running into issues installing OpenIFEM directly onto your computer. 
 
 ## Prerequisites
 - First, install docker on your computer. This can be docker desktop (easier, but more than needed), but only docker engine is required. The instructions to install docker engine or docker desktop can be found [here](https://docs.docker.com/engine/install/). 
